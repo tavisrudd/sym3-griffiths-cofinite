@@ -1,0 +1,130 @@
+{
+  "content_sha256": "f4383d518ee381d4a808801fd3083c445d23343a5ace5bd6d821293f8b9577b9",
+  "excluded_path_count": 0,
+  "excluded_release_outputs": [],
+  "excluded_symlinks": [],
+  "files": [
+    {
+      "bytes": 108,
+      "mode": "100644",
+      "path": ".gitignore",
+      "role": "export-support",
+      "sha256": "8aec252fe1e8e2a04924eeac30581deea8368b151c9e82d6601a1d6393be8b27",
+      "source_blob": null
+    },
+    {
+      "bytes": 833,
+      "mode": "100644",
+      "path": ".zenodo.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "48b6346cac35c0156fc2965a181874f76ab9a49996cebf2f3fa423a11ced31ab",
+      "source_blob": "6a8755a2c9e57e591a162892c0ce451f189a7d2d"
+    },
+    {
+      "bytes": 470,
+      "mode": "100644",
+      "path": "LICENSE",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "55bd30dbbfb4a62d77bfd74a183e68ac3fa392c12802e0b56ad02613b9248d7c",
+      "source_blob": "48fe1688b86d4e1feef1d929170e74cc8adff356"
+    },
+    {
+      "bytes": 392,
+      "mode": "100644",
+      "path": "Makefile",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "05c656f2a8ee06d829ada7ca2c1b10d16b34ce345a0d0bb1aa9605433d50d5ea",
+      "source_blob": "e29094b21fa580091050d10981357de7a74fbbf2"
+    },
+    {
+      "bytes": 509,
+      "mode": "100644",
+      "path": "PROVENANCE.md",
+      "role": "provenance",
+      "sha256": "e2f259e60f84a2ce393be2ad447726b1f1e2bb36913dbac7616f5c6f7de32a8f",
+      "source_blob": null
+    },
+    {
+      "bytes": 5015,
+      "mode": "100644",
+      "path": "README.md",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "ae2ffde297b4929c6baa2d73833097a2ca73a9b8ef20b3596f1ad118b496cfb5",
+      "source_blob": "8ff02fc7d17d01d063a52599c535779894b5c3bf"
+    },
+    {
+      "bytes": 431618,
+      "mode": "100644",
+      "path": "sym3_griffiths_cofinite.pdf",
+      "rewrites": [],
+      "role": "release-output",
+      "sha256": "52259ebab518723141c99a86fa464ea1be02650d6f457f27d79b17584c6a56cd",
+      "source_blob": "f2d0e1de04e7db3eb465177de3a9b065e416a4c4"
+    },
+    {
+      "bytes": 73175,
+      "mode": "100644",
+      "path": "sym3_griffiths_cofinite.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "cb69695132d7b86c5b868f0da0541cbc67606fd44d8cc420c98cf53671ddc25e",
+      "source_blob": "e694f387d23903412cf17d14609036d33f78ef03"
+    },
+    {
+      "bytes": 3211,
+      "mode": "100644",
+      "path": "verification/README.md",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "33b10046bddde4bde383b15b09b45d1c92dfe2cc72b79b5d5a205ab630b8df14",
+      "source_blob": "9ac79ef18eb163508d4286dd7539de23623bc272"
+    },
+    {
+      "bytes": 258,
+      "mode": "100644",
+      "path": "verification/SHA256SUMS",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "d5f09c26acc88804f37fc37c74ec54c98ee6719afd17fe1251241a45cd1714fa",
+      "source_blob": "1b19a432f40f239a23185ed9f6ca44f7eece4546"
+    },
+    {
+      "bytes": 661,
+      "mode": "100755",
+      "path": "verification/replay.sh",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "484f423356e8198b3c72d68cd7791f492373ca8fa2c7e1ace09371488745f9bd",
+      "source_blob": "ca8a3f581e47a05d120ffa0da647e683fe0101e0"
+    },
+    {
+      "bytes": 2874,
+      "mode": "100644",
+      "path": "verification/sym3_cofinite_checks.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "02e28bbd6b4fbdfb83180587f667603523692cfa98a0e1b1fd44d6c34d860309",
+      "source_blob": "cf15bda5e16ca25a627baa9107581b4f2d692020"
+    },
+    {
+      "bytes": 23269,
+      "mode": "100644",
+      "path": "verification/sym3_cofinite_checks.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "dca2ffd48cd21f24f5526850a4d32266d609ec3a456f85684bf6588080cd55f7",
+      "source_blob": "29a2008c8c32c77afb20a6c2a2d49f682f080d06"
+    }
+  ],
+  "github": "tavisrudd/sym3-griffiths-cofinite",
+  "main_sources": [
+    "sym3_griffiths_cofinite.tex"
+  ],
+  "manifest_self_excluded": true,
+  "repository": "sym3-griffiths-cofinite",
+  "schema_version": 1
+}
